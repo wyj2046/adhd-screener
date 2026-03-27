@@ -27,7 +27,41 @@
     <!-- 问卷页 -->
     <section id="questionnaire-page" class="page">
       <div class="container">
-        <!-- 内容将在后续任务填充 -->
+        <div class="card">
+          <!-- 进度条 -->
+          <div class="progress-text" id="progress-text">
+            问题 1 / 18
+          </div>
+          <div class="progress-bar">
+            <div class="progress-fill" id="progress-fill" style="width: 0%"></div>
+          </div>
+
+          <!-- 问题内容 -->
+          <h2 id="question-number">问题 1</h2>
+          <p id="question-text" style="font-size: 20px; margin-bottom: 24px;"></p>
+
+          <!-- 提示按钮 -->
+          <div class="tooltip-btn" id="tooltip-btn" onclick="toggleTooltip()">
+            <span>💡</span>
+            <span>小贴士：通俗解释</span>
+          </div>
+          <div class="tooltip" id="tooltip"></div>
+
+          <!-- 选项列表 -->
+          <div class="options" id="options-container">
+            <!-- 选项将由 JavaScript 动态生成 -->
+          </div>
+
+          <!-- 导航按钮 -->
+          <div class="btn-group">
+            <button class="btn btn-secondary" id="prev-btn" onclick="prevQuestion()" disabled>
+              ← 上一题
+            </button>
+            <button class="btn btn-secondary" id="skip-btn" onclick="skipQuestion()">
+              跳过 →
+            </button>
+          </div>
+        </div>
       </div>
     </section>
 
