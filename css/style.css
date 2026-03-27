@@ -105,3 +105,16 @@ a:hover {
 .page.active {
   opacity: 1;
 }
+
+/* 风险等级颜色类 */
+.risk-low {
+  color: var(--success);
+}
+
+.risk-medium {
+  color: var(--warning);
+}
+
+.risk-high {
+  color: var(--danger);
+}
