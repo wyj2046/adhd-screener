@@ -105,7 +105,57 @@
     <!-- 资源页 -->
     <section id="resources-page" class="page">
       <div class="container">
-        <!-- 内容将在后续任务填充 -->
+        <div class="card">
+          <!-- 标题 -->
+          <h1>ADHD 相关资源</h1>
+          <p style="color: var(--text-light); margin-bottom: 32px;">
+            了解更多 ADHD 知识，寻求专业帮助
+          </p>
+
+          <!-- 科普资源 -->
+          <div class="resource-section">
+            <h3>📚 科普文章</h3>
+            <div class="resource-links">
+              <a href="https://www.additudemag.com/" target="_blank" class="resource-link">
+                ADDitude Magazine（英文）
+              </a>
+              <a href="https://chadd.org/" target="_blank" class="resource-link">
+                CHADD - ADHD 组织（英文）
+              </a>
+              <a href="https://www.who.int/" target="_blank" class="resource-link">
+                世界卫生组织 WHO
+              </a>
+            </div>
+          </div>
+
+          <!-- 专业帮助 -->
+          <div class="resource-section">
+            <h3>🏥 专业帮助</h3>
+            <div class="resource-links">
+              <a href="#" class="resource-link" onclick="alert('请搜索当地医院精神科或心理科')">
+                医院精神科/心理科
+              </a>
+              <a href="#" class="resource-link" onclick="alert('请搜索当地心理咨询机构')">
+                心理咨询机构
+              </a>
+            </div>
+          </div>
+
+          <!-- 提示 -->
+          <div class="disclaimer" style="margin-top: 32px;">
+            💡 建议先记录自己的症状表现，就医时与医生详细沟通
+          </div>
+
+          <!-- 操作按钮 -->
+          <div class="btn-group">
+            <button class="btn btn-secondary" onclick="showPage('results')">
+              返回结果
+            </button>
+            <button class="btn btn-primary" onclick="restartTest()">
+              重新测试
+            </button>
+          </div>
+        </div>
       </div>
     </section>
   </div>

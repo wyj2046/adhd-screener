@@ -213,3 +213,113 @@
   background: rgba(107, 115, 176, 0.1);
   text-decoration: none;
 }
+
+/* 结果页样式 */
+.result-score {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.score-label {
+  font-size: 14px;
+  color: var(--text-light);
+  margin-bottom: 8px;
+}
+
+.score-value {
+  font-size: 32px;
+  font-weight: 600;
+  color: var(--primary-start);
+}
+
+.score-bar {
+  width: 100%;
+  height: 12px;
+  background: var(--background);
+  border-radius: 6px;
+  margin-top: 12px;
+}
+
+.score-bar-fill {
+  height: 100%;
+  border-radius: 6px;
+  transition: width 0.8s ease;
+}
+
+.score-bar-fill.risk-low {
+  background: var(--success);
+}
+
+.score-bar-fill.risk-medium {
+  background: var(--warning);
+}
+
+.score-bar-fill.risk-high {
+  background: var(--danger);
+}
+
+/* 风险等级指示器 */
+.risk-indicator {
+  text-align: center;
+  padding: 16px;
+  border-radius: 12px;
+  margin-bottom: 32px;
+}
+
+.risk-indicator.risk-low {
+  background: rgba(124, 179, 66, 0.1);
+}
+
+.risk-indicator.risk-medium {
+  background: rgba(251, 192, 45, 0.1);
+}
+
+.risk-indicator.risk-high {
+  background: rgba(229, 115, 115, 0.1);
+}
+
+.risk-icon {
+  font-size: 24px;
+  margin-right: 8px;
+}
+
+.risk-label {
+  font-size: 20px;
+  font-weight: 500;
+}
+
+/* 图表容器 */
+.chart-container {
+  margin-bottom: 32px;
+}
+
+.chart-container h3 {
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+/* 建议区域 */
+.recommendations {
+  margin-bottom: 24px;
+}
+
+.recommendation-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.recommendation-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 12px;
+  background: var(--background);
+  border-radius: 8px;
+}
+
+.recommendation-item::before {
+  content: "•";
+  color: var(--accent);
+  font-weight: 600;
+}
