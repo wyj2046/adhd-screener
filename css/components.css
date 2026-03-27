@@ -184,3 +184,32 @@
   color: var(--success);
   font-weight: 600;
 }
+
+/* 块级按钮 */
+.btn-block {
+  display: block;
+  width: 100%;
+}
+
+/* 资源页样式 */
+.resource-section {
+  margin-bottom: 24px;
+}
+
+.resource-links {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.resource-link {
+  padding: 12px 16px;
+  background: var(--background);
+  border-radius: 8px;
+  display: block;
+}
+
+.resource-link:hover {
+  background: rgba(107, 115, 176, 0.1);
+  text-decoration: none;
+}

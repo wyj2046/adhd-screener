@@ -20,7 +20,37 @@
     <!-- 欢迎页 -->
     <section id="welcome-page" class="page active">
       <div class="container">
-        <!-- 内容将在后续任务填充 -->
+        <div class="card">
+          <!-- 大脑图标 -->
+          <div class="card-icon">
+            <svg class="icon icon-brain" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 2C9.5 2 7.5 4 7.5 6.5C7.5 7.5 8 8.5 8.5 9C7 9.5 6 11 6 13C6 15.5 8 17.5 10.5 17.5C11 17.5 11.5 17.5 12 17.5V22H13V17.5C13.5 17.5 14 17.5 14.5 17.5C17 17.5 19 15.5 19 13C19 11 18 9.5 16.5 9C17 8.5 17.5 7.5 17.5 6.5C17.5 4 15.5 2 13 2H12Z"/>
+            </svg>
+          </div>
+
+          <!-- 标题 -->
+          <h1>了解你的注意力模式</h1>
+          <p style="text-align: center; color: var(--text-light); margin-bottom: 32px;">
+            一个 5 分钟的科学筛查
+          </p>
+
+          <!-- 特点列表 -->
+          <div class="list" style="margin-bottom: 32px;">
+            <div class="list-item">完全隐私，数据不上传</div>
+            <div class="list-item">国际标准量表（WHO ASRS-v1.1）</div>
+            <div class="list-item">立即查看结果</div>
+          </div>
+
+          <!-- 开始按钮 -->
+          <button class="btn btn-primary btn-block" id="start-btn" onclick="startQuestionnaire()">
+            开始筛查
+          </button>
+
+          <!-- 免责声明 -->
+          <div class="disclaimer">
+            ⚠️ 这不是医学诊断，仅作筛查参考。如有疑虑请咨询专业医生。
+          </div>
+        </div>
       </div>
     </section>
 
